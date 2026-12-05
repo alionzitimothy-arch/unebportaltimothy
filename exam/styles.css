@@ -1,0 +1,278 @@
+/* ==========================================================================
+   Global Styles & Typography
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9;
+    color: #222222;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    color: #003366; /* UNEB Institutional Navy Blue */
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+/* ==========================================================================
+   Header & Horizontal Navigation Bar
+   ========================================================================== */
+header {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 20px 5%;
+    border-bottom: 4px solid #d4af37; /* Gold accent */
+}
+
+header h1 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #002244;
+    padding: 12px 16px;
+    border-radius: 4px;
+}
+
+nav ul li a {
+    text-decoration: none; /* No underlines */
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #d4af37;
+    color: #002244; /* Hover colour change */
+}
+
+/* ==========================================================================
+   Main Content Layout
+   ========================================================================== */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+    flex: 1;
+}
+
+section, article {
+    background-color: #ffffff;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-radius: 6px;
+    border: 1px solid #dce3ea;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+/* Lists Styling */
+ol.exam-steps {
+    margin-left: 24px;
+    margin-top: 10px;
+}
+
+ol.exam-steps li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+}
+
+ul.square-list {
+    list-style-type: square; /* Square bullet points as required */
+    margin-left: 24px;
+    margin-top: 10px;
+}
+
+ul.square-list li {
+    margin-bottom: 8px;
+    padding-left: 4px;
+}
+
+.malpractice-alert {
+    border-left: 6px solid #b30000;
+    background-color: #fffafa;
+}
+
+.malpractice-alert h2 {
+    color: #b30000;
+}
+
+/* ==========================================================================
+   Timetable Table Styling (timetable.html)
+   ========================================================================== */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #ffffff;
+}
+
+caption {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #8899a6; /* Visible borders */
+    padding: 12px 15px; /* Cell padding */
+    text-align: left;
+}
+
+thead th {
+    background-color: #003366; /* Distinct background colour */
+    color: #ffffff; /* Bold white text */
+    font-weight: bold;
+}
+
+/* Alternating row background colours */
+tbody tr:nth-child(even) {
+    background-color: #eef3f8;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.special-row {
+    background-color: #fff8dc !important;
+    font-weight: 600;
+    text-align: center;
+    color: #4a3b00;
+}
+
+/* ==========================================================================
+   Help Desk Form & Buttons (helpdesk.html)
+   ========================================================================== */
+.form-group {
+    margin-bottom: 18px;
+}
+
+label.field-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #003366;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #b0bec5;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #003366;
+    box-shadow: 0 0 0 2px rgba(0, 51, 102, 0.15);
+}
+
+.inline-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 6px;
+}
+
+.inline-options label {
+    font-weight: normal;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.required-star {
+    color: #b30000;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn-submit {
+    background-color: #003366;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #004c99;
+}
+
+.btn-uneb {
+    background-color: #d4af37;
+    color: #002244;
+    border: 1px solid #b59224;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-uneb:hover {
+    background-color: #e5c14b;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+footer {
+    background-color: #002244;
+    color: #e0e6ed;
+    text-align: center;
+    padding: 20px 5%;
+    margin-top: auto;
+    border-top: 4px solid #d4af37;
+}
+
+footer p {
+    margin-bottom: 6px;
+    font-size: 0.92rem;
+}

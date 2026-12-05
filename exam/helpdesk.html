@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk | UNEB UACE 2026 Candidate Support Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">UACE 2026 Timetable</a></li>
+                <li><a href="helpdesk.html" class="active">Help Desk & Reporting</a></li>
+                <li><a href="rules.html">Examination Rules</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Candidate & Parent Help Desk Enquiry Form</h2>
+            <p>
+                Submit your timetable inquiry, registration query, or confidential malpractice report below. Fields marked with <span class="required-star">*</span> are compulsory.
+            </p>
+
+            <form action="#" method="post" onsubmit="alert('Thank you! Your enquiry has been recorded by the UNEB UACE 2026 Help Desk.'); return false;">
+                
+                <!-- Full Name -->
+                <div class="form-group">
+                    <label for="fullname" class="field-label">Full Name <span class="required-star">*</span></label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g., Nakato Sarah" required>
+                </div>
+
+                <!-- Email Box -->
+                <div class="form-group">
+                    <label for="email" class="field-label">Email Address <span class="required-star">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="e.g., sarah.nakato@example.com" required>
+                </div>
+
+                <!-- Telephone Box -->
+                <div class="form-group">
+                    <label for="telephone" class="field-label">Telephone Number <span class="required-star">*</span></label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="e.g., +256 772 123456" required>
+                </div>
+
+                <!-- UACE Index Number Box with Pattern -->
+                <!-- 
+                    EXPLANATION OF UACE INDEX NUMBER REGEX PATTERN (U\d{4}/\d{3}):
+                    - 'U' : Matches the mandatory uppercase letter 'U' indicating a Uganda examination centre.
+                    - '\d{4}' : Matches exactly 4 digits representing the UNEB Centre Number (e.g., 0001).
+                    - '/' : Matches the forward slash separator between the centre number and candidate number.
+                    - '\d{3}' : Matches exactly 3 digits representing the individual Candidate Number (e.g., 512).
+                    Example valid format: U0001/512
+                -->
+                <div class="form-group">
+                    <label for="index_number" class="field-label">UACE Index Number <span class="required-star">*</span></label>
+                    <input type="text" id="index_number" name="index_number" 
+                           pattern="U\d{4}/\d{3}" 
+                           title="Enter a valid UNEB UACE Index Number in the format U0001/512 (Uppercase U, 4 digits, slash, 3 digits)." 
+                           placeholder="Format: U0001/512" required>
+                </div>
+
+                <!-- Drop-down list of at least five districts -->
+                <div class="form-group">
+                    <label for="district" class="field-label">District of Examination Centre <span class="required-star">*</span></label>
+                    <select id="district" name="district" required>
+                        <option value="">-- Select a District --</option>
+                        <option value="Kampala">Kampala</option>
+                        <option value="Wakiso">Wakiso</option>
+                        <option value="Mukono">Mukono</option>
+                        <option value="Jinja">Jinja</option>
+                        <option value="Mbarara">Mbarara</option>
+                        <option value="Gulu">Gulu</option>
+                        <option value="Mbale">Mbale</option>
+                    </select>
+                </div>
+
+                <!-- Radio buttons for type of person asking -->
+                <div class="form-group">
+                    <span class="field-label">I am inquiring as a: <span class="required-star">*</span></span>
+                    <div class="inline-options">
+                        <label><input type="radio" name="person_type" value="Candidate" required> Candidate</label>
+                        <label><input type="radio" name="person_type" value="Parent"> Parent</label>
+                        <label><input type="radio" name="person_type" value="School"> School</label>
+                    </div>
+                </div>
+
+                <!-- Check boxes for topic of the enquiry -->
+                <div class="form-group">
+                    <span class="field-label">Topic of Enquiry (Select all that apply):</span>
+                    <div class="inline-options">
+                        <label><input type="checkbox" name="topic" value="Paper Dates & Timetable"> Paper Dates & Timetable</label>
+                        <label><input type="checkbox" name="topic" value="Allowed Examination Items"> Allowed Examination Items</label>
+                        <label><input type="checkbox" name="topic" value="Report Malpractice"> Report Malpractice</label>
+                        <label><input type="checkbox" name="topic" value="Registration & Index Details"> Registration & Index Details</label>
+                    </div>
+                </div>
+
+                <!-- Text area for the message -->
+                <div class="form-group">
+                    <label for="message" class="field-label">Detailed Message <span class="required-star">*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="Describe your question or provide details of the incident here..." required></textarea>
+                </div>
+
+                <!-- Submit Button & UNEB SITE Button -->
+                <div class="button-row">
+                    <button type="submit" class="btn-submit">Submit Enquiry</button>
+                    <button type="button" class="btn-uneb" onclick="window.open('https://uneb.ac.ug', '_blank', 'noopener,noreferrer')">UNEB SITE</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Uganda National Examinations Board (UNEB) — UACE 2026 Support Desk</strong></p>
+        <p>Physical Address: Plot 35, Martyrs Way, Ntinda, P.O. Box 7066, Kampala, Uganda</p>
+        <p>Toll-Free Helpline: 0800-111-427 | Email: uace2026support@uneb.ac.ug</p>
+        <p>© 2026 Uganda National Examinations Board. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
